@@ -1,0 +1,27 @@
+{
+  "name": "シャシンキョカ｜写真掲載の許可・不許可の一覧",
+  "short_name": "シャシンキョカ",
+  "description": "名簿：学級・番号・氏名（よみ）。許可：媒体ごと（学校HP・学校だより／学級通信・SNS・新聞やテレビ・卒業アルバム）に ○許可／△顔が分からなければ可（後ろ姿・遠く）／×不可。名前：名前の掲載 可／不可（学年・下の名前だけ可など、メモ）。変",
+  "id": "/shashin-kyoka/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#be185d",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
